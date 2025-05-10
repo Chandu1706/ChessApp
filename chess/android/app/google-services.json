@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1033219094616",
+    "project_id": "chessapp-383b8",
+    "storage_bucket": "chessapp-383b8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033219094616:android:44c1422cac3e396342b22d",
+        "android_client_info": {
+          "package_name": "com.example.chess"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1033219094616-7oiffareuv47nqhlc31oe5shb0q4jokd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chess",
+            "certificate_hash": "8a647c5d4628284dcf595d1898cfc185bb62f3a9"
+          }
+        },
+        {
+          "client_id": "1033219094616-b89d551jflabg388clcnduld7u68o7a9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLk_EjmQC2VJ7iADXJfJdVDn6gYY0uzOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1033219094616-b89d551jflabg388clcnduld7u68o7a9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1033219094616-sategdbjkhjrm59t5v5q96t1f0r954j8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chess"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
